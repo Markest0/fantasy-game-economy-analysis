@@ -1,0 +1,31 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and credentials
+.env
+.env.*
+credentials.json
+
+# Raw data
+data/raw/
+*.csv
+*.xlsx
+*.dump
+*.backup
+
+# Database connections
+.dbeaver/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Power BI temporary files
+*.pbix.tmp
